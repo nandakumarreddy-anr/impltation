@@ -1,0 +1,6 @@
+/DisasterAlert
+│── app.py
+│── /static
+│   └── script.js
+└── /templates
+    └── index.html
